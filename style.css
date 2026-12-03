@@ -494,15 +494,15 @@ body:has(.project-page) .navbar-center a[href="/portfolio.html"]::after {
 .project-hero > img:hover { transform: scale(1.015); }
 .vertical-line { display: none; }
 .project-text { order: 1; min-width: 0; }
-.project-text::before {
-  content: "GIS & REMOTE SENSING · PROJECT";
+.project-eyebrow {
   display: block;
+  margin: 0 0 1.25rem !important;
   color: var(--site-mint);
-  font-size: 0.73rem;
+  font-size: 0.73rem !important;
   font-weight: 700;
   line-height: 1.5;
   letter-spacing: 0.18em;
-  margin-bottom: 1.25rem;
+  text-transform: uppercase;
 }
 .project-text h1 {
   color: white;

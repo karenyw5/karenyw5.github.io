@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karen Wang | GIS Portfolio</title>
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="../map-challenge.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script defer src="../map-challenge.js"></script>
+
+</head>
+<body>
+<header class="home-header">
+  <nav class="home-nav" aria-label="Main navigation">
+    <a class="home-brand" href="../index.html" aria-label="Karen Wang, About page">
+      <span class="home-brand-name">Karen Wang</span>
+      <span class="home-brand-tag">GIS &amp; Remote Sensing</span>
+    </a>
+    <ul class="home-nav-links">
+      <li><a href="../index.html">About</a></li>
+      <li><a href="../portfolio.html">Portfolio</a></li>
+      <li><a class="home-nav-contact" href="../index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <main class="challenge-page">
+    <section class="challenge-hero" aria-labelledby="challenge-title">
+      <div class="challenge-hero-inner">
+        <a class="challenge-back" href="../portfolio.html">
+          <span aria-hidden="true">←</span> Back to portfolio
+        </a>
+        <h1 id="challenge-title">#30DayMapChallenge <span>2026</span></h1>
+        <div class="project-text">
+          <p><i>Karen Wang</i></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="challenge-intro" aria-labelledby="challenge-intro-title">
+      <div class="challenge-container">
+        <p>
+          The <a href="https://30daymapchallenge.com/" target="_blank" rel="noopener noreferrer">30 Day Map Challenge</a>
+          is an annual cartographic challenge featuring a different mapping theme for each day of November.
+          Participants are encouraged to create and share a map each day. Unless otherwise noted,
+          I made these maps using ArcGIS Pro, with occasional finishing touches in Adobe Illustrator.
+        </p>
+      </div>
+    </section>
+
+    <section class="challenge-gallery-section" aria-label="Map gallery">
+      <div class="challenge-container">
+        <div id="challenge-gallery" class="challenge-gallery"></div>
+        <p id="challenge-empty" class="challenge-empty" hidden>No map images found yet. Add your images to <code>images/30daymapchallenge/</code> or update their filenames in <code>map-challenge.js</code>.</p>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="challenge-lightbox" id="challenge-lightbox" aria-labelledby="challenge-modal-title">
+    <div class="challenge-lightbox-layout">
+      <div class="challenge-lightbox-image-wrap">
+        <img id="challenge-modal-image" alt="" />
+        <button class="challenge-lightbox-arrow challenge-lightbox-prev" id="challenge-prev" type="button" aria-label="Previous map"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+        <button class="challenge-lightbox-arrow challenge-lightbox-next" id="challenge-next" type="button" aria-label="Next map"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <div class="challenge-lightbox-info">
+        <button type="button" id="challenge-close" class="challenge-close" aria-label="Close map viewer"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        <p class="challenge-modal-day" id="challenge-modal-day"></p>
+        <h2 id="challenge-modal-title"></h2>
+        <p id="challenge-modal-caption"></p>
+        <a id="challenge-open-image" target="_blank" rel="noopener noreferrer" href="#">Open full-size image <span aria-hidden="true">↗</span></a>
+        <p class="challenge-counter" id="challenge-counter"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="home-footer">
+    <div class="home-footer-inner">
+      <div class="home-footer-rule" aria-hidden="true"></div>
+      <div class="home-footer-social" aria-label="Connect with Karen">
+        <a href="mailto:karenyw@umich.edu" aria-label="Email Karen"><i class="fa-regular fa-envelope" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/karenwangumich/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+        <a href="https://github.com/karenyw5" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+      </div>
+      <p>&copy; 2026 Karen Wang</p>
+    </div>
+  </footer>
+</body>
+</html>
