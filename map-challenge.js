@@ -33,7 +33,7 @@ const challengeMaps = [
     caption: "A screenshot of a participatory GIS app I'm developing in collaboration with my teammates for my master's capstone project with The Nature Conservancy, designed to help local communities in Indonesia map the benefits they receive from seagrass ecosystems. Still a work in progress!" },
   { day: 17, theme: "Light & Dark", ext: "jpg", filenameTheme: "light_dark", 
     caption: "Sentinel-2 imagery with hillshade layered over to accentuate terrain and shadows." },
-  { day: 18, theme: "NULL", ext: "jpg", filenameTheme: "null",
+  { day: 18, theme: "NULL", ext: "jpg", filenameTheme: "NULL",
     caption: "A map inspired by and using data from the IOM Missing Migrants Project, which documents migrant deaths and disappearances along migration routes worldwide. I highly recommend exploring their work!" },
   { day: 19, theme: "Senses: Smell", ext: "jpg", filenameTheme: "smell",
     caption: "The distribution of perfume stores across Manhattan, using OpenStreetMap data." },
