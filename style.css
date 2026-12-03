@@ -222,6 +222,16 @@ html { scroll-behavior: smooth; }
 .home-page .home-skill h3 { margin: 0 0 0.75rem; font: 700 1.05rem/1.45 var(--home-heading-font); color: var(--home-teal); }
 .home-skill p { margin: 0; line-height: 1.75; font-size: 0.95rem; }
 
+/* Featured */
+.home-featured-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.home-featured-grid .project-card-image {
+  aspect-ratio: 16 / 9;
+}
+
 /* Contact */
 .home-contact-grid { display: grid; grid-template-columns: 1fr 0.9fr; align-items: center; gap: 3rem; }
 .home-contact p:not(.home-section-label) { font-size: 1.06rem; line-height: 1.8; }
@@ -369,6 +379,55 @@ body:has(.project-page) .navbar-center a[href="/portfolio.html"]::after {
   transform-origin: left center;
 }
 
+/* Reduce whitespace between About Me and Interests */
+.home-page #about {
+  padding-bottom: 1.75rem;
+}
+
+/* Interests & Skills: remove gray background */
+.home-page .home-skills {
+  background: transparent;
+  border: none;
+  padding-top: 1.5rem;
+  padding-bottom: 3.5rem;
+}
+
+/* Featured Projects */
+.home-page .home-featured {
+  background: var(--home-mist);
+  border-top: 1px solid #e3edf0;
+  border-bottom: 1px solid #e3edf0;
+  padding: 3.5rem 0 4rem;
+}
+
+.home-featured-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.home-featured-grid .project-card-body {
+  padding: 1.15rem 1.3rem;
+}
+
+.home-featured-grid .project-card-body h3 {
+  margin: 0;
+  font: 700 1.05rem/1.5 "Libre Baskerville", Georgia, serif;
+  color: var(--site-blue);
+}
+
+/* Responsive cards */
+@media (max-width: 850px) {
+  .home-featured-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .home-featured-grid {
+    grid-template-columns: 1fr;
+  }
+}
 
 /* Portfolio grid */
 .portfolio-header {
@@ -617,4 +676,9 @@ footer:not(.home-footer) p { margin: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
+
+.project-text::before {
+  content: none !important;
+  display: none !important;
 }
